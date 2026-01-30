@@ -1,0 +1,53 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "Auto Rickshaw"
+    },
+    {
+      "id": 1,
+      "name": "Bus"
+    },
+    {
+      "id": 2,
+      "name": "CNG \/ Tempo"
+    },
+    {
+      "id": 3,
+      "name": "Cycle Rickshaw"
+    },
+    {
+      "id": 4,
+      "name": "Jeep \/ SUV"
+    },
+    {
+      "id": 5,
+      "name": "Microbus"
+    },
+    {
+      "id": 6,
+      "name": "Minibus"
+    },
+    {
+      "id": 7,
+      "name": "Motorcycle"
+    },
+    {
+      "id": 8,
+      "name": "Private Sedan Car"
+    },
+    {
+      "id": 9,
+      "name": "Traile"
+    },
+    {
+      "id": 10,
+      "name": "Truck"
+    }
+  ],
+  "info": {
+    "year": 2026,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}

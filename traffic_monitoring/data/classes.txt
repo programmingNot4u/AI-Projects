@@ -1,0 +1,11 @@
+Auto Rickshaw
+Bus
+CNG / Tempo
+Cycle Rickshaw
+Jeep / SUV
+Microbus
+Minibus
+Motorcycle
+Private Sedan Car
+Traile
+Truck
